@@ -1,0 +1,3 @@
+mutation InsertExerciseRecord($data: String!) @auth(level: NO_ACCESS) {
+  someTable_insert(data: { data: $data })
+}
