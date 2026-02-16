@@ -1,4 +1,4 @@
-type SomeTable @table(name: "test", key: ["id"]) {
-  id: UUID! @default(expr: "uuidV4()")
-  data: String!
+type ReproUuidExpr @table(name: "repro_uuid_exprs", key: ["id"]) {
+  id: UUID!
+  label: String!
 }

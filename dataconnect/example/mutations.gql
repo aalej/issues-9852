@@ -1,3 +1,3 @@
-mutation InsertExerciseRecord($data: String!) @auth(level: NO_ACCESS) {
-  someTable_insert(data: { data: $data })
+mutation TestInsert @auth(level: NO_ACCESS) {
+  reproUuidExpr_insert(data: { id_expr: "uuidV4()", label: "repro-uuid-expr" })
 }

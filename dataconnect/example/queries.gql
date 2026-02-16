@@ -1,6 +1,6 @@
-query ListEverything @auth(level: PUBLIC) {
-  someTables {
+query ListData @auth(level: NO_ACCESS) {
+  reproUuidExprs {
     id
-    data
+    label
   }
 }
